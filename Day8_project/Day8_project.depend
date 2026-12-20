@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1797102604 source:c:\users\tarunnandgouli\desktop\c_programming\mini_projects\day8_project\main.c
+	<stdio.h>
+	<stdlib.h>
+
